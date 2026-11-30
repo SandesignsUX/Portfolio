@@ -48,6 +48,88 @@ const SharpCaseStudy = () => {
             <span className="cs-constraint">Enterprise SaaS complexity</span>
             <span className="cs-constraint">Project shut down before testing</span>
           </div>
+
+          {/* QUICK IMPACT & HIGHLIGHT STATS (V1: ACCENT CARDS) */}
+          <div className="cs-stat-grid--v1" aria-label="Key Project Metrics">
+            <div className="cs-stat-card">
+              <span className="cs-stat-number">50,000+</span>
+              <span className="cs-stat-label">Geo-tagged OOH billboard sites</span>
+            </div>
+            <div className="cs-stat-card">
+              <span className="cs-stat-number">26 Cities</span>
+              <span className="cs-stat-label">Hyperlocal media analytics reach</span>
+            </div>
+            <div className="cs-stat-card">
+              <span className="cs-stat-number">2–4 Hrs</span>
+              <span className="cs-stat-label">Daily active usage by media planners</span>
+            </div>
+            <div className="cs-stat-card">
+              <span className="cs-stat-number">Dual Brief</span>
+              <span className="cs-stat-label">Internal efficiency + Client-ready SaaS</span>
+            </div>
+          </div>
+
+          {/* MASTER EXECUTIVE TL;DR BANNER (V2: TIMELINE FLOW) */}
+          <div className="cs-master-tldr--v2" aria-label="Case Study Executive Summary">
+            <div className="cs-tldr-header">
+              <div className="cs-tldr-title-wrap">
+                <span className="cs-tldr-icon" aria-hidden="true">⚡</span>
+                <h3 className="cs-tldr-title">Executive Summary — Case Study Storyline</h3>
+              </div>
+              <span className="cs-tldr-sub">30-Second Timeline Briefing</span>
+            </div>
+
+            <div className="cs-tldr-v2-timeline">
+              <div className="cs-tldr-v2-node">
+                <div className="cs-tldr-v2-num">01</div>
+                <div className="cs-tldr-v2-content">
+                  <div className="cs-tldr-v2-title">01 — The Product</div>
+                  <div className="cs-tldr-v2-desc">Enterprise OOH advertising platform for planning &amp; measuring campaigns across 50k+ sites.</div>
+                </div>
+              </div>
+
+              <div className="cs-tldr-v2-node">
+                <div className="cs-tldr-v2-num">02</div>
+                <div className="cs-tldr-v2-content">
+                  <div className="cs-tldr-v2-title">02 — Research</div>
+                  <div className="cs-tldr-v2-desc">4 user interviews, full content audit (18 pages, 50+ screens), and Nielsen 10 heuristic evaluation.</div>
+                </div>
+              </div>
+
+              <div className="cs-tldr-v2-node">
+                <div className="cs-tldr-v2-num">03</div>
+                <div className="cs-tldr-v2-content">
+                  <div className="cs-tldr-v2-title">03 — Findings</div>
+                  <div className="cs-tldr-v2-desc">Buried primary features, confusing naming, hated pie/donut charts, and no auto-save recovery.</div>
+                </div>
+              </div>
+
+              <div className="cs-tldr-v2-node">
+                <div className="cs-tldr-v2-num">04</div>
+                <div className="cs-tldr-v2-content">
+                  <div className="cs-tldr-v2-title">04 — Design</div>
+                  <div className="cs-tldr-v2-desc">Streamlined navigation, standardized campaign terms, swapped pie charts for bar graphs, added auto-save.</div>
+                </div>
+              </div>
+
+              <div className="cs-tldr-v2-node">
+                <div className="cs-tldr-v2-num">05</div>
+                <div className="cs-tldr-v2-content">
+                  <div className="cs-tldr-v2-title">05 — Outcomes</div>
+                  <div className="cs-tldr-v2-desc">Transformed complex internal legacy workflow into a clean, modern SaaS client-ready interface.</div>
+                </div>
+              </div>
+
+              <div className="cs-tldr-v2-node">
+                <div className="cs-tldr-v2-num">06</div>
+                <div className="cs-tldr-v2-content">
+                  <div className="cs-tldr-v2-title">06 — Reflections</div>
+                  <div className="cs-tldr-v2-desc">Internal users adapt around pain points; watching users live reveals friction surveys miss.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+
           <CaseStudyImage aspectClass="aspect-hero" placeholderIcon="📊" placeholderText="SHARP platform — campaign dashboard + map view" />
           <div className="img-caption">SHARP (OOHAxis) — Laqshya Media Group's proprietary tool for planning and measuring OOH campaigns across 50,000+ sites in 26 cities.</div>
         </div>

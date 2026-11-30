@@ -19,7 +19,7 @@ export default function WorkSection() {
           </div>
         </motion.div>
         <motion.div className="section-meta" variants={fadeUp} custom={0.1}>
-          3 case studies
+          4 case studies
           <br />
           2023 – 2024
         </motion.div>

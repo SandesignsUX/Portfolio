@@ -31,7 +31,7 @@ export default function Hero() {
               <h1 className="hero-name" id="hero-heading">
                 I'm Sandeep
               </h1>
-              <div className="hero-role">UX and Product Designer</div>
+              <div className="hero-role">UX Designer</div>
             </motion.div>
 
             <motion.div
@@ -50,17 +50,6 @@ export default function Hero() {
               Previously designed zero-to-one digital products handling high-stakes
               financial data and operational workflows.
             </motion.p>
-
-            <motion.div
-              className="hero-meta-tags"
-              variants={fadeUp}
-              custom={0.2}
-              aria-label="Overview facts"
-            >
-              <span className="hero-tag">3 case studies</span>
-              <span className="hero-tag">Enterprise SaaS</span>
-              <span className="hero-tag">Mumbai</span>
-            </motion.div>
 
             <motion.div
               className="hero-actions"

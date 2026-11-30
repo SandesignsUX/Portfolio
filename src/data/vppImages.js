@@ -4,9 +4,21 @@
  */
 export const vppImages = {
   hero: {
-    src: "/assets/VPP/Hero Image Framer.jpg",
-    alt: "VPP fuel station operations platform — product overview",
-    aspectClass: "aspect-hero",
+    src: "/assets/VPP/hero_banner_vpp.png",
+    alt: "Fuel Station Operations: A Digital Transformation — multi-platform screen overview",
+    aspectClass: "aspect-screen",
+    fit: "cover",
+  },
+  heroBanner: {
+    src: "/assets/VPP/hero_banner_vpp.png",
+    alt: "Fuel Station Operations: A Digital Transformation — multi-platform screen overview",
+    aspectClass: "aspect-hero-banner",
+    fit: "cover",
+  },
+  discovery: {
+    src: "/assets/VPP/On-Site Discovery.png",
+    alt: "On-site discovery — legacy paper shift registers, tally chits, and manual Excel sheets",
+    aspectClass: "aspect-screen",
     fit: "cover",
   },
   designProcess: {
@@ -36,6 +48,42 @@ export const vppImages = {
   mockupsAfterTest: {
     src: "/assets/VPP/post-testing_wireframes_vc.jpg",
     alt: "Post-testing mockups — final screens after usability testing",
+    aspectClass: "aspect-screen",
+    fit: "contain",
+  },
+  decision1: {
+    src: "/assets/VPP/Decision 01.png?v=2",
+    alt: "Decision 01: 8-Button Android Interface & Auto-Advancing Entry Flow",
+    aspectClass: "aspect-screen",
+    fit: "contain",
+  },
+  decision2: {
+    src: "/assets/VPP/Decision 02.png?v=2",
+    alt: "Decision 02: Credit Payments Ledger & Automated Invoice Output",
+    aspectClass: "aspect-screen",
+    fit: "contain",
+  },
+  decision3: {
+    src: "/assets/VPP/Decision 03.png",
+    alt: "Decision 03: Automated Reconciliation & Loss Variance Guardrails",
+    aspectClass: "aspect-screen",
+    fit: "contain",
+  },
+  decision4: {
+    src: "/assets/VPP/Wireframes Desktop new.jpg",
+    alt: "Decision 4: Information Density for Back-Office — High-density desktop portal",
+    aspectClass: "aspect-screen",
+    fit: "contain",
+  },
+  flaw: {
+    src: "/assets/VPP/mobile_wireframes_vc.jpg",
+    alt: "The Flaw: Blank input fields that forced attendants back to paper registers",
+    aspectClass: "aspect-screen",
+    fit: "contain",
+  },
+  iteration: {
+    src: "/assets/VPP/post-testing_wireframes_vc.jpg",
+    alt: "The Key Iteration: Smart form pre-filling opening readings from prior shift",
     aspectClass: "aspect-screen",
     fit: "contain",
   },
