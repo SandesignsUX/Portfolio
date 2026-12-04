@@ -46,8 +46,8 @@ export const vppImages = {
     fit: "contain",
   },
   mockupsAfterTest: {
-    src: "/assets/VPP/post-testing_wireframes_vc.jpg",
-    alt: "Post-testing mockups — final screens after usability testing",
+    src: "/assets/VPP/Iteration 01.png",
+    alt: "V2 production refinement: unconfirmed bank transfer queue and row-level statement verification",
     aspectClass: "aspect-screen",
     fit: "contain",
   },

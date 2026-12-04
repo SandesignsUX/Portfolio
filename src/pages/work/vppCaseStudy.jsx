@@ -54,12 +54,11 @@ const VPPCaseStudy = () => {
 
   const tldrData = [
     { id: 'sec-context', label: 'Context', text: 'A busy fuel station in Mumbai operating 24/7 across physical paper registers, offline Excel sheets, and Tally.' },
-    { id: 'sec-problem', label: 'Problem', text: 'Fragmented relay race: attendants wrote sales on paper, accountant manually typed into Excel, and re-entered into Tally the next day. Attendants faced 45–60 min unpaid waiting queues.' },
-    // { id: 'sec-constraints', label: 'Constraints', text: 'A 3-week developer handoff sprint, no existing design system, and non-tech-savvy operational staff.' },
-    { id: 'sec-strategy', label: 'Decisions', text: 'Skipped wireframes to test real numbers from day one; built an 8-button mobile screen for attendants, paired with a web portal for back-office staff & owner.' },
-    { id: 'sec-flow', label: 'Key Iteration', text: 'Testing showed 3 of 4 attendants went back to paper because forms were blank; redesigned inputs to auto-populate opening meter readings from prior shift closing numbers.' },
-    { id: 'sec-impact', label: 'Impact', text: 'Replaced manual bottlenecks with ~15 min digital shift closing, automated credit invoicing, targeted inline audit error flags, and real-time owner profit visibility.' },
-    { id: 'sec-takeaways', label: 'Reflections', text: 'Forms should adapt to daily staff habits rather than database requirements. On-site testing caught fundamental usability issues before release.' },
+    { id: 'sec-problem', label: 'Problem', text: 'Fragmented relay race: attendants wrote sales on paper, the accountant typed them into Excel, and re-entered them into Tally the next day while attendants waited in 45 to 60 min queues.' },
+    { id: 'sec-strategy', label: 'Decisions', text: 'Built an 8-button single-tap mobile app for attendants, paired with automated credit fleet billing and inline audit guardrails on the web portal.' },
+    { id: 'sec-flow', label: 'Iteration', text: 'Skipped static prototypes to ship a live V1 fast, catching a critical gap during real shift runs where unverified digital payments masked cash shortages.' },
+    { id: 'sec-impact', label: 'Impact', text: 'Eliminated triple data entry and office handover queues, compressed month-end credit billing to a single-day review, and gave the owner live profit visibility.' },
+    { id: 'sec-takeaways', label: 'Reflections', text: 'Forms must adapt to daily forecourt habits rather than database rules. Shipping V1 into live operations exposed cash and inventory edge cases quickly.' },
   ];
 
   return (
@@ -107,24 +106,24 @@ const VPPCaseStudy = () => {
           {/* KEY PROJECT METRICS (BENTO GLOW) */}
           <div className="cs-stat-grid--v3" aria-label="Key Project Metrics">
             <div className="cs-stat-card-v3">
+              <span className="cs-stat-badge-v3">Data Entry</span>
+              <span className="cs-stat-num-v3">Single Entry</span>
+              <span className="cs-stat-label-v3">Replaced the 3-step paper, Excel, and Tally transcription chain</span>
+            </div>
+            <div className="cs-stat-card-v3">
               <span className="cs-stat-badge-v3">Shift Handover</span>
-              <span className="cs-stat-num-v3">~50%</span>
-              <span className="cs-stat-label-v3">Shift handover dropped from 30–45 min to ~15–20 min</span>
+              <span className="cs-stat-num-v3">No Queues</span>
+              <span className="cs-stat-label-v3">Attendants submit locked meter readings on mobile without office waits</span>
             </div>
             <div className="cs-stat-card-v3">
-              <span className="cs-stat-badge-v3">Workplace</span>
-              <span className="cs-stat-num-v3">0 Unpaid OT</span>
-              <span className="cs-stat-label-v3">Attendants finish their shifts and head home on schedule</span>
+              <span className="cs-stat-badge-v3">Credit Billing</span>
+              <span className="cs-stat-num-v3">Single-Day</span>
+              <span className="cs-stat-label-v3">Month-end fleet invoicing cut from 5 days to automated verification &amp; PDF export</span>
             </div>
             <div className="cs-stat-card-v3">
-              <span className="cs-stat-badge-v3">Invoicing</span>
-              <span className="cs-stat-num-v3">Instant</span>
-              <span className="cs-stat-label-v3">Backend computes volume, dues, interest &amp; taxes for PDF</span>
-            </div>
-            <div className="cs-stat-card-v3">
-              <span className="cs-stat-badge-v3">Compliance</span>
-              <span className="cs-stat-num-v3">Zero Math</span>
-              <span className="cs-stat-label-v3">Automated year-end tax reports with pinpoint error tracing</span>
+              <span className="cs-stat-badge-v3">Reconciliation</span>
+              <span className="cs-stat-num-v3">Inline Audits</span>
+              <span className="cs-stat-label-v3">Automated dip-loss checks, bank transfer verification, and edit logs</span>
             </div>
           </div>
 
@@ -133,7 +132,7 @@ const VPPCaseStudy = () => {
             <div className="cs-tldr-header">
               <div className="cs-tldr-title-wrap">
                 <span className="cs-tldr-icon" aria-hidden="true">⚡</span>
-                <h3 className="cs-tldr-title">Executive Summary — Storyline Flow</h3>
+                <h3 className="cs-tldr-title">Executive Summary · Storyline Flow</h3>
               </div>
             </div>
 
@@ -170,7 +169,7 @@ const VPPCaseStudy = () => {
 
         {/* SECTION 1: THE REALITY BEHIND THE PROJECT */}
         <section id="sec-context" className="cs-section">
-          <div className="cs-section-eyebrow">01 — Context &amp; Reality</div>
+          <div className="cs-section-eyebrow">01 · Context &amp; Reality</div>
           <h2 className="cs-section-title">The Reality Behind the Project</h2>
 
           <p className="body-text">
@@ -264,7 +263,7 @@ const VPPCaseStudy = () => {
 
         {/* SECTION 2: ON-SITE DISCOVERY */}
         <section id="sec-problem" className="cs-section">
-          <div className="cs-section-eyebrow">02 — On-site Discovery</div>
+          <div className="cs-section-eyebrow">02 · On-site Discovery</div>
           <h2 className="cs-section-title">What We Found on the Ground</h2>
 
           <p className="body-text">
@@ -388,7 +387,7 @@ const VPPCaseStudy = () => {
 
         {/* SECTION 3: STRATEGY & DECISIONS */}
         <section id="sec-strategy" className="cs-section">
-          <div className="cs-section-eyebrow">03 — PRACTICAL DECISIONS</div>
+          <div className="cs-section-eyebrow">03 · Practical Decisions</div>
           <h2 className="cs-section-title">Core Interface Architecture</h2>
 
           <p className="body-text">
@@ -491,36 +490,41 @@ const VPPCaseStudy = () => {
 
         {/* SECTION 4: USABILITY TESTING & ITERATION */}
         <section id="sec-flow" className="cs-section">
-          <div className="cs-section-eyebrow">04 — Usability Testing</div>
-          <h2 className="cs-section-title">Tested Where It Actually Mattered</h2>
+          <div className="cs-section-eyebrow">04 · Live Testing &amp; Rapid Iteration</div>
+          <h2 className="cs-section-title">Shipping V1 Fast to Test With Real Shift Numbers</h2>
 
           <p className="body-text">
-            We tested the staging build on-site during a live evening shift change with real cash and fuel volumes:
+            Because the client needed a working system within weeks, we bypassed traditional wireframing and prototype testing. Instead, we shipped a functional V1 build directly into live station operations and iterated alongside the staff and accountant.
+          </p>
+
+          <p className="body-text">
+            Skipping upfront prototyping is not an ideal design workflow, since it meant fixing friction in live code rather than on paper. Under a tight launch deadline, however, testing with real cash, UPI batches, and shift volumes exposed a critical accounting blind spot that static mockups would have missed:
           </p>
 
           <div className="pull-quote">
             <div className="pull-quote-text">
-              &ldquo;3 out of 4 attendants reached for their paper logbook mid-task. The app gave them blank fields where they expected baseline numbers. We had designed for how a database stores records, not how attendants actually work on shift.&rdquo;
+              &ldquo;Bypassing static prototypes meant we had to resolve workflow friction in live builds, not on paper. Once real shift cash and UPI batches hit the system, a major gap between our V1 assumptions and daily cash reconciliation surfaced immediately.&rdquo;
             </div>
             <div className="pull-quote-attr">
-              On-site Station Testing Observation
+              Pragmatic Tradeoff · Live Production Testing
             </div>
           </div>
 
+          {/* Iteration: Unconfirmed Bank Transfers */}
           <div className="flow-paths-container">
             <div className="flow-path-card flow-path-card--a">
               <span className="flow-path-badge flow-path-badge--a">The Flaw</span>
-              <h3 className="flow-path-title">Blank Field Obstacle</h3>
+              <h3 className="flow-path-title">Unverified Digital Deductions</h3>
               <p className="flow-path-desc">
-                Blank input fields forced attendants back to paper registers to look up starting numbers.
+                In V1, UPI and card batches logged on mobile immediately reduced expected cash totals, masking unsettled terminal batches or entry typos until month-end.
               </p>
             </div>
 
             <div className="flow-path-card flow-path-card--b">
-              <span className="flow-path-badge flow-path-badge--b">The Key Iteration</span>
-              <h3 className="flow-path-title">Auto-Populated Baseline Values</h3>
+              <span className="flow-path-badge flow-path-badge--b">The Iteration</span>
+              <h3 className="flow-path-title">Unconfirmed Bank Transfer Queue</h3>
               <p className="flow-path-desc">
-                Redesigned inputs to auto-populate opening meter readings directly from the previous shift's verified closing numbers. Attendants only log the closing digit; the system computes net liters and sales automatically.
+                Added a pending verification counter and row-level confirm checkboxes in the Bank Transfers view so digital claims only clear cash balances once matched against bank statements.
               </p>
             </div>
           </div>
@@ -533,18 +537,18 @@ const VPPCaseStudy = () => {
               loading="lazy"
             />
             <figcaption className="mt-3 text-center text-sm text-neutral-400 cs-figure-caption">
-              The original blank form compared to the pre-filled smart closing form.
+              V2 production refinement shipped during live testing: unconfirmed bank transfer queue and row-level statement verification.
             </figcaption>
           </figure>
         </section>
 
         {/* SECTION 5: OPERATIONAL IMPACT & TRANSFORMATION */}
         <section id="sec-impact" className="cs-section">
-          <div className="cs-section-eyebrow">05 — Operational Impact &amp; Transformation</div>
+          <div className="cs-section-eyebrow">05 · Operational Impact &amp; Transformation</div>
           <h2 className="cs-section-title">From Manual Bottlenecks to Real-Time Visibility</h2>
 
           <p className="body-text">
-            Replacing the three-step transcription chain transformed ground forecourt flow, eliminated unpaid overtime, and converted monthly commercial credit billing into an automated background engine.
+            Replacing the three-step transcription chain transformed ground forecourt flow, eliminated unpaid office queues, and turned monthly commercial credit billing into an automated verification workflow.
           </p>
 
           <div className="cs-table-wrap">
@@ -559,13 +563,13 @@ const VPPCaseStudy = () => {
               <tbody>
                 <tr>
                   <td><strong>Shift Handover</strong></td>
-                  <td>45–60 min unpaid queue waiting for manual register tally checks</td>
-                  <td><strong>~15 min digital closing</strong> with zero hours of unpaid overtime</td>
+                  <td>45 to 60 min unpaid queue waiting for manual register tally checks</td>
+                  <td><strong>Direct mobile closing</strong> with auto-fetched baselines and zero office queues</td>
                 </tr>
                 <tr>
                   <td><strong>Credit Invoicing</strong></td>
                   <td>Multi-day manual math, loose paper chits &amp; WhatsApp bill photos</td>
-                  <td><strong>Instant PDF download</strong> with automated interest &amp; GST tax calculations</td>
+                  <td><strong>Single-day review &amp; PDF export</strong> with automated dues, interest &amp; GST math</td>
                 </tr>
                 <tr>
                   <td><strong>Audit &amp; Error Tracing</strong></td>
@@ -583,15 +587,15 @@ const VPPCaseStudy = () => {
 
           <div className="card-grid-two" style={{ marginTop: '24px' }}>
             <div className="info-card">
-              <div className="info-card__title">~50% Faster Shift Closing &amp; 0 Unpaid Overtime</div>
+              <div className="info-card__title">Direct Mobile Shift Closing Without Office Queues</div>
               <p className="info-card__desc">
-                Shift handover dropped from 45–60 min to ~15–20 min. Attendants finish their shifts and head home on schedule without waiting in office queues.
+                Auto-fetching previous closing readings and calculating nozzle sales on screen removed manual register tallies at shift end. Attendants submit their numbers on mobile and head home on schedule without waiting in line.
               </p>
             </div>
             <div className="info-card">
-              <div className="info-card__title">Instant Credit PDF &amp; Zero Math Tax Audits</div>
+              <div className="info-card__title">Automated Credit Billing &amp; Traceable Tax Audits</div>
               <p className="info-card__desc">
-                Backend computes volume, previous dues, interest penalties, and taxes for 1-click PDF invoices. Automated tax reports pinpoint the exact date and entry of any discrepancy.
+                The portal aggregates shift credit slips, carries forward unpaid balances, and computes interest and GST slabs for direct PDF export. Inline variation checks and edit logs let the accountant trace discrepancies without digging through paper chits.
               </p>
             </div>
           </div>
@@ -599,14 +603,14 @@ const VPPCaseStudy = () => {
 
         {/* SECTION 6: HONEST RETROSPECTIVE */}
         <section id="sec-takeaways" className="cs-section">
-          <div className="cs-section-eyebrow">06 — Reflection</div>
+          <div className="cs-section-eyebrow">06 · Reflection</div>
           <h2 className="cs-section-title">Honest Retrospective</h2>
 
           <div className="card-grid-three">
             <div className="info-card">
               <div className="info-card__title">Design for Habits, Not Database Rules</div>
               <p className="info-card__desc">
-                Software shouldn't force users to look up numbers the system already knows. Pre-filling verified data removed the biggest barrier to ditching paper.
+                Software shouldn&apos;t force users to look up numbers the system already knows. Pre-filling verified data removed the biggest barrier to ditching paper.
               </p>
             </div>
             <div className="info-card">
@@ -618,7 +622,7 @@ const VPPCaseStudy = () => {
             <div className="info-card">
               <div className="info-card__title">The Next Logical Step (IoT)</div>
               <p className="info-card__desc">
-                The ultimate solution to attendant data entry isn't a better mobile form—it is direct pump hardware integration connecting dispensing units straight to the backend.
+                The ultimate solution to attendant data entry isn&apos;t a better mobile form. It is direct pump hardware integration connecting dispensing units straight to the backend.
               </p>
             </div>
           </div>
